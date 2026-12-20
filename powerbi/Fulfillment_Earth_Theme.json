@@ -1,0 +1,22 @@
+{
+  "name": "Fulfillment Earth",
+  "dataColors": [
+    "#426871",
+    "#D6B85D",
+    "#A3623A",
+    "#C25A3D",
+    "#C39B6A",
+    "#016E51",
+    "#998F85",
+    "#FFA500"
+  ],
+  "background": "#F9F7F2",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#426871",
+  "textClasses": {
+    "title": { "fontFace": "Georgia", "fontSize": 16, "color": "#2B2B2B" },
+    "header": { "fontFace": "Verdana", "fontSize": 12, "color": "#2B2B2B" },
+    "label": { "fontFace": "Verdana", "fontSize": 11, "color": "#2B2B2B" },
+    "callout": { "fontFace": "Verdana", "fontSize": 28, "color": "#2B2B2B" }
+  }
+}
