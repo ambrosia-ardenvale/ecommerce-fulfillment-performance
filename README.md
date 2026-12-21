@@ -12,7 +12,9 @@ An end-to-end analytics project: raw order data in SQL Server, a cleaned analyti
 
 The full report is in [`docs/E-Commerce_Fulfillment_Performance_2026_Report.pdf`](docs/E-Commerce_Fulfillment_Performance_2026_Report.pdf) (7 pages: Summary, Late Orders, Cost & Carriers, Trends, Data Quality, and two documentation pages).
 
-<!-- Add 3-4 screenshots here, e.g. ![Summary](docs/screenshots/summary.png) -->
+![Summary page](docs/summary.png)
+![Late Orders page](docs/late-orders.png)
+![Cost and Carriers page](docs/cost-and-carriers.png)
 
 ## What I found
 
